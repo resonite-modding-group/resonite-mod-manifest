@@ -657,6 +657,27 @@
                         }
                     }
                 },
+                "cat.colin.RefUnhacking": {
+                    "category": "Technical Tweaks",
+                    "description": "Changes the string representation of RefIDs to intentionally break Ref Hacking.",
+                    "name": "RefUnhacking",
+                    "sourceLocation": "https://forge.colintimbarndt.de/Colin/resonite-ref-unhacking-mod",
+                    "tags": [
+                        "protoflux"
+                    ],
+                    "versions": {
+                        "1.1.1": {
+                            "artifacts": [
+                                {
+                                    "sha256": "4cd0e2b582da632915a960f3b7eac172d05b39997487b8285e95c21f064d2cfb",
+                                    "url": "https://forge.colintimbarndt.de/Colin/resonite-ref-unhacking-mod/releases/download/v1.1.1/RefUnhacking.dll"
+                                }
+                            ],
+                            "changelog": "Fixed repository link and built for net11.",
+                            "releaseUrl": "https://forge.colintimbarndt.de/Colin/resonite-ref-unhacking-mod/releases/tag/v1.1.1"
+                        }
+                    }
+                },
                 "cat.colin.ResdbTools": {
                     "category": "Dashboard",
                     "description": "Extends the inventory browser with tools to get and modify Resonite database records.",
