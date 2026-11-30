@@ -30,7 +30,8 @@
 					"url": "https://forge.moldy.gift/Baplar/Resonite.JustLetItGo/releases/download/1.5.0/JustLetItGo.dll",
 					"sha256": "7c4918c616ce5b81cfd067c19aae9a3b574d640ca54a941af080f3c95ffb8b56"
 				}
-			]
+			],
+			"changelog": "Undo cleanup on user leaving\nReimplement SessionAssetGathered to call TrySetResult instead of SetResult"
 		},
 		"1.6.0": {
   		"releaseUrl": "https://forge.moldy.gift/Baplar/Resonite.JustLetItGo/releases/tag/1.6.0",
