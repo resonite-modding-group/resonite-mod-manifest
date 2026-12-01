@@ -417,6 +417,15 @@
                                 }
                             ],
                             "releaseUrl": "https://github.com/Restrainite/Restrainite/releases/tag/v4.0.0"
+                        },
+                        "4.0.1": {
+                            "artifacts": [
+                                {
+                                    "sha256": "2d8c8a8e7425cca8a2e0cd8359e21d8dafaa8d789c27dec3a984fa924162a4d1",
+                                    "url": "https://github.com/Restrainite/Restrainite/releases/download/v4.0.1/Restrainite.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/Restrainite/Restrainite/releases/tag/v4.0.1"
                         }
                     },
                     "website": "https://restrainite.github.io/"
