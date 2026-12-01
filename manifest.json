@@ -3428,7 +3428,18 @@
                                     "url": "https://forge.moldy.gift/Baplar/Resonite.JustLetItGo/releases/download/1.5.0/JustLetItGo.dll"
                                 }
                             ],
+                            "changelog": "Undo cleanup on user leaving\nReimplement SessionAssetGathered to call TrySetResult instead of SetResult",
                             "releaseUrl": "https://forge.moldy.gift/Baplar/Resonite.JustLetItGo/releases/tag/1.5.0"
+                        },
+                        "1.6.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "16e49695d4e4d23e8cd4691f050c34d109733b09e5b8084af6394e3d9e60e9e0",
+                                    "url": "https://forge.moldy.gift/Baplar/Resonite.JustLetItGo/releases/download/1.6.0/JustLetItGo.dll"
+                                }
+                            ],
+                            "changelog": "Recompiled for .NET 11\nReworked patches to circumvent Harmony's current runtime-async limitations",
+                            "releaseUrl": "https://forge.moldy.gift/Baplar/Resonite.JustLetItGo/releases/tag/1.6.0"
                         }
                     }
                 },
@@ -3546,6 +3557,7 @@
                                     "url": "https://forge.moldy.gift/Baplar/Resonite.SmileForTheCamera/releases/download/1.1.0/SmileForTheCamera.dll"
                                 }
                             ],
+                            "changelog": "Added streaming camera support",
                             "releaseUrl": "https://forge.moldy.gift/Baplar/Resonite.SmileForTheCamera/releases/tag/1.1.0"
                         },
                         "1.2.0": {
@@ -3555,6 +3567,7 @@
                                     "url": "https://forge.moldy.gift/Baplar/Resonite.SmileForTheCamera/releases/download/1.2.0/SmileForTheCamera.dll"
                                 }
                             ],
+                            "changelog": "Added finger photo support",
                             "releaseUrl": "https://forge.moldy.gift/Baplar/Resonite.SmileForTheCamera/releases/tag/1.2.0"
                         },
                         "1.3.0": {
@@ -3564,6 +3577,7 @@
                                     "url": "https://forge.moldy.gift/Baplar/Resonite.SmileForTheCamera/releases/download/1.3.0/SmileForTheCamera.dll"
                                 }
                             ],
+                            "changelog": "Updated component name after video capture update",
                             "releaseUrl": "https://forge.moldy.gift/Baplar/Resonite.SmileForTheCamera/releases/tag/1.3.0"
                         },
                         "1.4.0": {
@@ -3573,6 +3587,7 @@
                                     "url": "https://forge.moldy.gift/Baplar/Resonite.SmileForTheCamera/releases/download/1.4.0/SmileForTheCamera.dll"
                                 }
                             ],
+                            "changelog": "Recompiled for .NET 11\nReworked patches to circumvent Harmony's current runtime-async limitations",
                             "releaseUrl": "https://forge.moldy.gift/Baplar/Resonite.SmileForTheCamera/releases/tag/1.4.0"
                         }
                     }
