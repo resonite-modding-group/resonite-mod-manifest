@@ -5,6 +5,16 @@
 	"category": "Wizards",
 	"sourceLocation": "https://codeberg.org/Raidriar/Resurfacer",
 	"versions": {
+		"0.5.0": {
+			"releaseUrl": "https://codeberg.org/Raidriar/Resurfacer/releases/tag/0.5.0",
+			"artifacts": [
+				{
+					"url": "https://codeberg.org/Raidriar/Resurfacer/releases/download/0.5.0/Resurfacer.dll",
+					"filename": "Resurfacer.dll",
+					"sha256": "d8ed1d9f93c7b03b3abf41055aa2585ceae18a9fb32c15e37b0c2410860bf58f"
+				}
+			]
+		},
 		"0.4.1": {
 			"releaseUrl": "https://codeberg.org/Raidriar/Resurfacer/releases/tag/0.4.1",
 			"artifacts": [
