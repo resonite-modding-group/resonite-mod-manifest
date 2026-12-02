@@ -6,6 +6,14 @@
 	"sourceLocation": "https://github.com/pardeike/Harmony",
 	"website": "https://harmony.pardeike.net/",
 	"versions": {
+		"3.0.0-rc.9": {
+			"releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v3.0.0-rc.9",
+			"artifacts": [{
+				"url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.5/0Harmony.dll",
+				"sha256": "7f75d6da67c5e98f2187f87e06d7b8e52d0d88a722f715fb1ef12191a1e68843",
+				"installLocation": "/rml_libs"
+			}]
+		},
 		"3.0.0-rc.8": {
 			"releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v3.0.0-rc.8",
 			"artifacts": [{
