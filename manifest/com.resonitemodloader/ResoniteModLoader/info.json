@@ -8,6 +8,19 @@
 		"plugin"
 	],
 	"versions": {
+		"5.0.5": {
+			"releaseUrl": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/tag/5.0.5",
+			"dependencies": {
+				"net.pardeike.harmony": {
+					"version": "^3.0.0-rc.9"
+				}
+			},
+			"artifacts": [{
+				"url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.5/ResoniteModLoader.dll",
+				"sha256": "5ef06ecbac4c64ecac160991f03b3bccc4f5ac470e8d3684a24d7d568e415545" 
+			}],
+			"changelog": "Rebuilt against harmony 3.0.0-rc.9 which brings runtime-async support"
+		},
 		"5.0.4": {
 			"releaseUrl": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/tag/5.0.4",
 			"dependencies": {
