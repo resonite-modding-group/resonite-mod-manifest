@@ -2248,6 +2248,21 @@
                                 }
                             },
                             "releaseUrl": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/tag/5.0.4"
+                        },
+                        "5.0.5": {
+                            "artifacts": [
+                                {
+                                    "sha256": "5ef06ecbac4c64ecac160991f03b3bccc4f5ac470e8d3684a24d7d568e415545",
+                                    "url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.5/ResoniteModLoader.dll"
+                                }
+                            ],
+                            "changelog": "Rebuilt against harmony 3.0.0-rc.9 which brings runtime-async support",
+                            "dependencies": {
+                                "net.pardeike.harmony": {
+                                    "version": "^3.0.0-rc.9"
+                                }
+                            },
+                            "releaseUrl": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/tag/5.0.5"
                         }
                     }
                 }
@@ -7452,6 +7467,16 @@
                                 }
                             ],
                             "releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v3.0.0-rc.8"
+                        },
+                        "3.0.0-rc.9": {
+                            "artifacts": [
+                                {
+                                    "installLocation": "/rml_libs",
+                                    "sha256": "7f75d6da67c5e98f2187f87e06d7b8e52d0d88a722f715fb1ef12191a1e68843",
+                                    "url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.5/0Harmony.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v3.0.0-rc.9"
                         }
                     },
                     "website": "https://harmony.pardeike.net/"
