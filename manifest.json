@@ -9860,6 +9860,16 @@
                             ],
                             "changelog": "Rebuild for Resonite 2026.7.7.829",
                             "releaseUrl": "https://github.com/New-Project-Final-Final-WIP/HeadlessTweaks/releases/tag/v2.2.1-b"
+                        },
+                        "2.2.2": {
+                            "artifacts": [
+                                {
+                                    "sha256": "96e5c9e752216f1a4790aae154a773863c8392abfc64677da56e6b888c44c74e",
+                                    "url": "https://github.com/New-Project-Final-Final-WIP/HeadlessTweaks/releases/download/v2.2.2/HeadlessTweaks.dll"
+                                }
+                            ],
+                            "changelog": "- Fix smart autosave\n- Update to dotnet 11",
+                            "releaseUrl": "https://github.com/New-Project-Final-Final-WIP/HeadlessTweaks/releases/tag/v2.2.2"
                         }
                     },
                     "website": "https://github.com/New-Project-Final-Final-WIP/HeadlessTweaks/blob/master/README.md"
