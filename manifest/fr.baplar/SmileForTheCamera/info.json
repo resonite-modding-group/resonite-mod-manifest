@@ -58,6 +58,15 @@
 				}
 			],
 			"changelog": "Recompiled for .NET 11\nReworked patches to circumvent Harmony's current runtime-async limitations"
+		},
+		"1.4.1": {
+			"releaseUrl": "https://forge.moldy.gift/Baplar/Resonite.SmileForTheCamera/releases/tag/1.4.1",
+			"artifacts": [
+				{
+					"url": "https://forge.moldy.gift/Baplar/Resonite.SmileForTheCamera/releases/download/1.4.1/SmileForTheCamera.dll",
+					"sha256": "693465572d4e0a68269e4ff234d12c1174b612cede8e032260c4c5868c437fa9"
+				}
+			]
 		}
 	}
 }
