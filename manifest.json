@@ -3910,11 +3910,14 @@
                 "lc.j4.hdpromex": {
                     "category": "Misc",
                     "description": "Exports statistics formatted for Prometheus to a web endpoint.",
+                    "flags": [
+                        "deprecated"
+                    ],
                     "name": "Headless Prometheus Exporter",
                     "platforms": [
                         "headless"
                     ],
-                    "sourceLocation": "https://g.j4.lc/general-stuff/resonite/headless-prometheus-exporter",
+                    "sourceLocation": "https://github.com/j4lc/Headless-Prometheus-Exporter",
                     "versions": {
                         "1.2.0": {
                             "artifacts": [
