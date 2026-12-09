@@ -9,6 +9,14 @@
 	"website": "https://github.com/New-Project-Final-Final-WIP/HeadlessTweaks/blob/master/README.md",
 	"sourceLocation": "https://github.com/New-Project-Final-Final-WIP/HeadlessTweaks",
 	"versions": {
+		"2.3.0": {
+			"releaseUrl": "https://github.com/New-Project-Final-Final-WIP/HeadlessTweaks/releases/tag/v2.3.0",
+			"changelog": "- Major webhook rework\n  - Dropped dependency on Discord.Net\n  - Multiple destinations for webhooks\n  - Fluxer webhook support\n  - Fixed a crash when user leaving a world \n  - Terminal command `sendToDiscord` has been renamed to `sendToWebhook`\n  \n- Off by default config to suppress the interactive command line by Cyberboss",
+			"artifacts": [{
+				"url": "https://github.com/New-Project-Final-Final-WIP/HeadlessTweaks/releases/download/v2.3.0/HeadlessTweaks.dll",
+				"sha256": "a3127663c9af8f0dbd7067a92c45703c6bbadcce4d5b2e27e87594390c9c2e4e"
+			}]
+		},
 		"2.2.2": {
 			"releaseUrl": "https://github.com/New-Project-Final-Final-WIP/HeadlessTweaks/releases/tag/v2.2.2",
 			"changelog": "- Fix smart autosave\n- Update to dotnet 11",
