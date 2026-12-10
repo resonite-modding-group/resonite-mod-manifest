@@ -6236,6 +6236,23 @@
                         }
                     }
                 },
+                "net.deltawolf.NoClickNotif": {
+                    "category": "Dashboard",
+                    "description": "Makes notifications only clickable while your dashboard is open",
+                    "name": "NoClickNotif",
+                    "sourceLocation": "https://github.com/XDelta/NoClickNotif",
+                    "versions": {
+                        "1.0.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "ff30b8826ab9a30028e1153b29f6ed3b50cacfc0a5e2d83546c7c892dfaa0ff6",
+                                    "url": "https://github.com/XDelta/NoClickNotif/releases/download/1.0.0/NoClickNotif.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/XDelta/NoClickNotif/releases/tag/1.0.0"
+                        }
+                    }
+                },
                 "net.deltawolf.NoSlotEnabled": {
                     "category": "Inspectors",
                     "description": "Disables the 'Enabled' checkbox on every slot in the inspector hierarchy.",
