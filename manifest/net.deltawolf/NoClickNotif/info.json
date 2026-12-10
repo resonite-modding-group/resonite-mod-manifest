@@ -1,0 +1,16 @@
+{
+	"name": "NoClickNotif",
+	"id": "net.deltawolf.NoClickNotif",
+	"description": "Makes notifications only clickable while your dashboard is open",
+	"category": "Dashboard",
+	"sourceLocation": "https://github.com/XDelta/NoClickNotif",
+	"versions": {
+		"1.0.0": {
+			"releaseUrl": "https://github.com/XDelta/NoClickNotif/releases/tag/1.0.0",
+			"artifacts": [{
+				"url": "https://github.com/XDelta/NoClickNotif/releases/download/1.0.0/NoClickNotif.dll",
+				"sha256": "ff30b8826ab9a30028e1153b29f6ed3b50cacfc0a5e2d83546c7c892dfaa0ff6"
+			}]
+		}
+	}
+}
