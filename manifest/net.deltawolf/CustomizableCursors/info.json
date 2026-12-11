@@ -1,0 +1,16 @@
+{
+	"name": "CustomizableCursors",
+	"id": "net.deltawolf.CustomizableCursors",
+	"description": "Allows changing how your cursor looks",
+	"category": "Visual Tweaks",
+	"sourceLocation": "https://github.com/XDelta/CustomizableCursors",
+	"versions": {
+		"1.0.0": {
+			"releaseUrl": "https://github.com/XDelta/CustomizableCursors/releases/tag/1.0.0",
+			"artifacts": [{
+				"url": "https://github.com/XDelta/CustomizableCursors/releases/download/1.0.0/CustomizableCursors.dll",
+				"sha256": "244136a165dde4144b29cec88f6c89147315486ffa2099b1718efa6afbe39305"
+			}]
+		}
+	}
+}
