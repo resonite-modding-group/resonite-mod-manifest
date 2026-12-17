@@ -2263,6 +2263,21 @@
                                 }
                             },
                             "releaseUrl": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/tag/5.0.5"
+                        },
+                        "5.0.6": {
+                            "artifacts": [
+                                {
+                                    "sha256": "5cf9d250b9f9c0e7f297818652ce2bbbb8af84d0541006cc4d8e71cea49aba33",
+                                    "url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.6/ResoniteModLoader.dll"
+                                }
+                            ],
+                            "changelog": "Rebuild",
+                            "dependencies": {
+                                "net.pardeike.harmony": {
+                                    "version": "^3.0.0-rc.11"
+                                }
+                            },
+                            "releaseUrl": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/tag/5.0.6"
                         }
                     }
                 }
@@ -7503,6 +7518,16 @@
                                 }
                             ],
                             "releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v2.4.3"
+                        },
+                        "3.0.0-rc.11": {
+                            "artifacts": [
+                                {
+                                    "installLocation": "/rml_libs",
+                                    "sha256": "ae276832ebb3e610b508543ca2df686f2c1375358347f87d058b37a14a60c6f7",
+                                    "url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.6/0Harmony.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v3.0.0-rc.11"
                         },
                         "3.0.0-rc.8": {
                             "artifacts": [
