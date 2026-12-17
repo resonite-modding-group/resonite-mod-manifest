@@ -8,6 +8,19 @@
 		"plugin"
 	],
 	"versions": {
+		"5.0.6": {
+			"releaseUrl": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/tag/5.0.6",
+			"dependencies": {
+				"net.pardeike.harmony": {
+					"version": "^3.0.0-rc.11"
+				}
+			},
+			"artifacts": [{
+				"url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.6/ResoniteModLoader.dll",
+				"sha256": "5cf9d250b9f9c0e7f297818652ce2bbbb8af84d0541006cc4d8e71cea49aba33" 
+			}],
+			"changelog": "Rebuild"
+		},
 		"5.0.5": {
 			"releaseUrl": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/tag/5.0.5",
 			"dependencies": {
