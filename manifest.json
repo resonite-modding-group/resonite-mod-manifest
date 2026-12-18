@@ -9021,6 +9021,15 @@
                                 }
                             ],
                             "releaseUrl": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/tag/v1.0.2"
+                        },
+                        "1.0.3": {
+                            "artifacts": [
+                                {
+                                    "sha256": "cb117619dfe0b01dbb22778d4f8543e5ee1cdf658e7eff7d5090b7475dea39f5",
+                                    "url": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/download/v1.0.3/NullableInputUI.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/tag/v1.0.3"
                         }
                     }
                 },
