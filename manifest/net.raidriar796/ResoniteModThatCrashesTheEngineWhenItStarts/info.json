@@ -1,0 +1,19 @@
+{
+	"name": "ResoniteModThatCrashesTheEngineWhenItStarts",
+	"id": "net.raidriar796.ResoniteModThatCrashesTheEngineWhenItStarts",
+	"description": "Crashes the engine when it starts.",
+	"category": "Meme",
+	"sourceLocation": "https://codeberg.org/Raidriar/ResoniteModThatCrashesTheEngineWhenItStarts",
+	"versions": {
+		"1.0.0": {
+			"releaseUrl": "https://codeberg.org/Raidriar/ResoniteModThatCrashesTheEngineWhenItStarts/releases/tag/1.0.0",
+			"artifacts": [
+				{
+					"url": "https://codeberg.org/Raidriar/ResoniteModThatCrashesTheEngineWhenItStarts/releases/download/1.0.0/ResoniteModThatCrashesTheEngineWhenItStarts.dll",
+					"filename": "ResoniteModThatCrashesTheEngineWhenItStarts.dll",
+					"sha256": "94AEA9166B68BFD692516F9CDB9E98D5F9636DBB1B3FD943B7BAAB631B92D670"
+				}
+			]
+		}
+	}
+}
