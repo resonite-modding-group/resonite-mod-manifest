@@ -7970,6 +7970,24 @@
                         }
                     }
                 },
+                "net.raidriar796.ResoniteModThatCrashesTheEngineWhenItStarts": {
+                    "category": "Memes",
+                    "description": "Crashes the engine when it starts.",
+                    "name": "ResoniteModThatCrashesTheEngineWhenItStarts",
+                    "sourceLocation": "https://codeberg.org/Raidriar/ResoniteModThatCrashesTheEngineWhenItStarts",
+                    "versions": {
+                        "1.0.0": {
+                            "artifacts": [
+                                {
+                                    "filename": "ResoniteModThatCrashesTheEngineWhenItStarts.dll",
+                                    "sha256": "94AEA9166B68BFD692516F9CDB9E98D5F9636DBB1B3FD943B7BAAB631B92D670",
+                                    "url": "https://codeberg.org/Raidriar/ResoniteModThatCrashesTheEngineWhenItStarts/releases/download/1.0.0/ResoniteModThatCrashesTheEngineWhenItStarts.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://codeberg.org/Raidriar/ResoniteModThatCrashesTheEngineWhenItStarts/releases/tag/1.0.0"
+                        }
+                    }
+                },
                 "net.raidriar796.Resurfacer": {
                     "category": "Wizards",
                     "description": "Adds batch texture operations.",
