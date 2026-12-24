@@ -1,10 +1,34 @@
 {
 	"name": "CopyHyperlink",
 	"id": "je.dj.CopyHyperlink",
-	"description": "Adds a \"Copy Link\" button to the hyperlink popup.",
+	"description": "Adds a 'Copy Link' button to the hyperlink popup. Also allows skipping the delay before being able to click open.",
 	"category": "Misc",
 	"sourceLocation": "https://github.com/djsime1/CopyHyperlink",
+	"tags": [
+		"dialog",
+		"open",
+		"url",
+		"countdown"
+	],
 	"versions": {
+		"1.1.0": {
+			"releaseUrl": "https://github.com/djsime1/CopyHyperlink/releases/tag/1.1.0",
+			"changelog": "Added:\n- Option to skip the 3-second delay before a hyperlink's 'Open' button becomes active\n\nUpdated:\n- Migrated project to .NET 10.0\n\nBuilt against Resonite version 2026.8.27.1094.",
+			"artifacts": [{
+				"filename": "CopyHyperlink.dll",
+				"url": "https://github.com/djsime1/CopyHyperlink/releases/download/1.1.0/CopyHyperlink.dll",
+				"sha256": "b95ed6b756a56ae18eb822ec98bc4ffb28ccdaefd5010bc31e419079df8a845c"
+			}]
+		},
+		"1.0.2": {
+			"releaseUrl": "https://github.com/djsime1/CopyHyperlink/releases/tag/1.0.2",
+			"changelog": "Updated:\n- Migrated project to .NET 9.0\n- Reordered hyperlink popup buttons so Copy is in the middle.\n\nFixed:\n- Copy button shows locale string instead of locale key.\n\nBuilt against Resonite version 2025.8.22.607.",
+			"artifacts": [{
+				"filename": "CopyHyperlink.dll",
+				"url": "https://github.com/djsime1/CopyHyperlink/releases/download/1.0.2/CopyHyperlink.dll",
+				"sha256": "1ff1c342c27b5d4296d20d5b79a0e1a6ea33deb380e9237a1b13a42b8d10e36b"
+			}]
+		},
 		"1.0.1": {
 			"releaseUrl": "https://github.com/djsime1/CopyHyperlink/releases/tag/1.0.1",
 			"changelog": "No functional changes, rebuilt for new game update.\nBuilt against Resonite version 2024.7.12.12.",

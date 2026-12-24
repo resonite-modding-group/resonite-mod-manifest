@@ -1,0 +1,47 @@
+{
+	"name": "JustLetItGo",
+	"id": "fr.baplar.JustLetItGo",
+	"description": "Improves the behavior of the local asset queue, in particular to work around the 'clogging' that can sometimes affect it. Experimental mod, may help but might also cause crashes, use at your own peril!",
+	"category": "Bug Workaround",
+	"sourceLocation": "https://forge.moldy.gift/Baplar/Resonite.JustLetItGo",
+	"platforms": [
+		"headless"
+	],
+	"tags": [
+		"clear",
+		"gather",
+		"job",
+		"stuck"
+	],
+	"versions": {
+		"1.4.0": {
+			"releaseUrl": "https://forge.chapril.org/Baplar/Resonite.JustLetItGo/releases/tag/1.4.0",
+			"artifacts": [
+				{
+					"url": "https://forge.chapril.org/Baplar/Resonite.JustLetItGo/releases/download/1.4.0/JustLetItGo.dll",
+					"sha256": "662e1e927da86853314ac9f888dad61d69f2e35f11bf2e4fa1d10103f7956a78"
+				}
+			]
+		},
+		"1.5.0": {
+			"releaseUrl": "https://forge.moldy.gift/Baplar/Resonite.JustLetItGo/releases/tag/1.5.0",
+			"artifacts": [
+				{
+					"url": "https://forge.moldy.gift/Baplar/Resonite.JustLetItGo/releases/download/1.5.0/JustLetItGo.dll",
+					"sha256": "7c4918c616ce5b81cfd067c19aae9a3b574d640ca54a941af080f3c95ffb8b56"
+				}
+			],
+			"changelog": "Undo cleanup on user leaving\nReimplement SessionAssetGathered to call TrySetResult instead of SetResult"
+		},
+		"1.6.0": {
+  		"releaseUrl": "https://forge.moldy.gift/Baplar/Resonite.JustLetItGo/releases/tag/1.6.0",
+  		"artifacts": [
+  			{
+  				"url": "https://forge.moldy.gift/Baplar/Resonite.JustLetItGo/releases/download/1.6.0/JustLetItGo.dll",
+  				"sha256": "16e49695d4e4d23e8cd4691f050c34d109733b09e5b8084af6394e3d9e60e9e0"
+  			}
+  		],
+      "changelog": "Recompiled for .NET 11\nReworked patches to circumvent Harmony's current runtime-async limitations"
+		}
+	}
+}

@@ -6,6 +6,48 @@
 	"sourceLocation": "https://github.com/pardeike/Harmony",
 	"website": "https://harmony.pardeike.net/",
 	"versions": {
+		"3.0.0-rc.11": {
+			"releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v3.0.0-rc.11",
+			"artifacts": [{
+				"url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.6/0Harmony.dll",
+				"sha256": "ae276832ebb3e610b508543ca2df686f2c1375358347f87d058b37a14a60c6f7",
+				"installLocation": "/rml_libs"
+			}]
+		},
+		"3.0.0-rc.9": {
+			"releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v3.0.0-rc.9",
+			"artifacts": [{
+				"url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.5/0Harmony.dll",
+				"sha256": "7f75d6da67c5e98f2187f87e06d7b8e52d0d88a722f715fb1ef12191a1e68843",
+				"installLocation": "/rml_libs"
+			}]
+		},
+		"3.0.0-rc.8": {
+			"releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v3.0.0-rc.8",
+			"artifacts": [{
+				"url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.4/0Harmony.dll",
+				"sha256": "0301490123818f0784dfcd97787fb62b7fd5b1990055944b9882695973792a68",
+				"installLocation": "/rml_libs"
+			}]
+		},
+		"2.4.3": {
+			"releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v2.4.3",
+			"artifacts": [{
+				"url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.2/0Harmony.dll",
+				"filename": "0Harmony.dll",
+				"sha256": "f7d167b2500808c6c2ad6e38b6efa2741a2b809f79b0e92c36e4a7079c38d9bb",
+				"installLocation": "/rml_libs"
+			}]
+		},
+		"2.4.2": {
+			"releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v2.4.2.0",
+			"artifacts": [{
+				"url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/4.2.0/0Harmony.dll",
+				"filename": "0Harmony.dll",
+				"sha256": "fd77b88724f4104440df0cf979a851d35eec75ea3a7e86297d04abe47c71aff6",
+				"installLocation": "/rml_libs"
+			}]
+		},
 		"2.4.0": {
 			"releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v2.4.0.0",
 			"artifacts": [{
@@ -14,7 +56,7 @@
 				"sha256": "81bb9e42e053309c3f000e9cd22895081f155e43e1e4074fcae681832afb5ede",
 				"installLocation": "/rml_libs"
 			}]
-		}, 
+		},
 		"2.3.3": {
 			"releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v2.3.3.0",
 			"artifacts": [{
@@ -23,7 +65,7 @@
 				"sha256": "e96fc01100b6bbdc094b900efe47850cf97aa9df7c6a78cbe723b1decf5a506a",
 				"installLocation": "/rml_libs"
 			}]
-		}, 
+		},
 		"2.2.2": {
 			"releaseUrl": "https://github.com/pardeike/Harmony/releases/tag/v2.2.2.0",
 			"artifacts": [{

@@ -14,12 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout main
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 2
 
       - name: setup python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.13"
           cache: "pip"
@@ -33,10 +33,16 @@ jobs:
           REF_NEW: ${{ github.head_ref || github.sha }}
         run: python3 generate_notification.py
 
-      - name: Send notification
+      - name: Send notification to Discord
         if: ${{ steps.gen.outputs.JSON != '' }}
         env:
           JSON: ${{ steps.gen.outputs.JSON }}
         run: |
           curl --fail -H 'Content-Type: application/json' --data-raw "$JSON" '${{ secrets.DISCORD_MOD_RELEASES_WEBHOOK_URL }}'
+      - name: Send notification to Fluxer
+        if: ${{ steps.gen.outputs.JSON != '' }}
+        env:
+          JSON: ${{ steps.gen.outputs.JSON }}
+        run: |
+          curl --fail -H 'Content-Type: application/json' --data-raw "$JSON" '${{ secrets.FLUXER_MOD_RELEASES_WEBHOOK_URL }}'
 

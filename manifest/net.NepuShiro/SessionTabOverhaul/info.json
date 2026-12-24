@@ -1,0 +1,26 @@
+{
+	"name": "SessionTabOverhaul",
+	"id": "net.NepuShiro.SessionTabOverhaul",
+	"description": "Improves the session tab of the dash, most notably the users list. Adds a Bring button.",
+	"category": "Dashboard",
+	"sourceLocation": "https://github.com/NepuShiro/ResoniteSessionTabOverhaul",
+	"additionalAuthors": [
+		"noblereign"
+	],
+	"versions": {
+		"2.2.0": {
+			"releaseUrl": "https://github.com/NepuShiro/ResoniteSessionTabOverhaul/releases/tag/2.2.0",
+			"artifacts": [{
+				"url": "https://github.com/NepuShiro/ResoniteSessionTabOverhaul/releases/download/2.2.0/SessionTabOverhaul.dll",
+				"sha256": "394656d35a948134e0360fe981f3a8876e4a0a3c53c4b84645a26b09058405db"
+			}]
+		},
+		"2.1.1": {
+			"releaseUrl": "https://github.com/NepuShiro/ResoniteSessionTabOverhaul/releases/tag/2.1.1",
+			"artifacts": [{
+				"url": "https://github.com/NepuShiro/ResoniteSessionTabOverhaul/releases/download/2.1.1/SessionTabOverhaul.dll",
+				"sha256": "602c92ffe4cd6067dadd70868651dd8c300b7550fbb48bcad025d9f2e6350d0a"
+			}]
+		}
+	}
+}

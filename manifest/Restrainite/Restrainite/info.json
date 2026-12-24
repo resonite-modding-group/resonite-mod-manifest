@@ -40,6 +40,69 @@
 					"sha256": "e4a001b230817e069ec3040fabc985d62b24d79958caffaf13e7cc8e8552e641"
 				}
 			]
+		},
+		"2.0.8": {
+			"releaseUrl": "https://github.com/Restrainite/Restrainite/releases/tag/v2.0.8",
+			"artifacts": [
+				{
+					"url": "https://github.com/Restrainite/Restrainite/releases/download/v2.0.8/Restrainite.dll",
+					"sha256": "434100a840a4b1417ea24e3835e094a7638b5aa01ddd08a6e2e6379c9ad72193"
+				}
+			]
+		},
+		"3.0.1": {
+			"releaseUrl": "https://github.com/Restrainite/Restrainite/releases/tag/v3.0.1",
+			"artifacts": [
+				{
+					"url": "https://github.com/Restrainite/Restrainite/releases/download/v3.0.1/Restrainite.dll",
+					"sha256": "ba7bef572117ec8ac5446f994f6626d1313a95079d6bce5ea6ee845b97cbe29c"
+				}
+			]
+		},
+		"3.0.2": {
+			"releaseUrl": "https://github.com/Restrainite/Restrainite/releases/tag/v3.0.2",
+			"artifacts": [
+				{
+					"url": "https://github.com/Restrainite/Restrainite/releases/download/v3.0.2/Restrainite.dll",
+					"sha256": "f30e4ec3713c87c25fb85d782b16a090a35238e91413d80003ead09892f4c671"
+				}
+			]
+		},
+		"3.0.5": {
+			"releaseUrl": "https://github.com/Restrainite/Restrainite/releases/tag/v3.0.5",
+			"artifacts": [
+				{
+					"url": "https://github.com/Restrainite/Restrainite/releases/download/v3.0.5/Restrainite.dll",
+					"sha256": "7207af17f50b8f491024d8aa61b0a26945a5688d4fd0f978349a70e7cb71909f"
+				}
+			]
+		},
+		"3.0.6": {
+			"releaseUrl": "https://github.com/Restrainite/Restrainite/releases/tag/v3.0.6",
+			"artifacts": [
+				{
+					"url": "https://github.com/Restrainite/Restrainite/releases/download/v3.0.6/Restrainite.dll",
+					"sha256": "f6cd35e02af78928d31ce7cacb39e5e88b6829ae8c9824fb9135a3a5f246a6c1"
+				}
+			]
+		},
+		"4.0.0": {
+			"releaseUrl": "https://github.com/Restrainite/Restrainite/releases/tag/v4.0.0",
+			"artifacts": [
+				{
+					"url": "https://github.com/Restrainite/Restrainite/releases/download/v4.0.0/Restrainite.dll",
+					"sha256": "cc482ee8c3a27ea3e4f65a4fcea76b018e15f6e9d452686303e25735acb6a229"
+				}
+			]
+		},
+		"4.0.1": {
+			"releaseUrl": "https://github.com/Restrainite/Restrainite/releases/tag/v4.0.1",
+			"artifacts": [
+				{
+					"url": "https://github.com/Restrainite/Restrainite/releases/download/v4.0.1/Restrainite.dll",
+					"sha256": "2d8c8a8e7425cca8a2e0cd8359e21d8dafaa8d789c27dec3a984fa924162a4d1"
+				}
+			]
 		}
 	},
 	"website": "https://restrainite.github.io/"

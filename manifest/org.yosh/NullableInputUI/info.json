@@ -1,0 +1,37 @@
+{
+	"name": "NullableInputUI",
+	"id": "org.yosh.NullableInputUI",
+	"description": "Adds basic UI for nullable input nodes.",
+	"category": "Protoflux",
+	"sourceLocation": "https://git.unix.dog/yosh/ResoniteNullableInputUI",
+	"versions": {
+		"1.0.0": {
+			"releaseUrl": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/tag/v1.0.0",
+			"artifacts": [{
+				"url": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/download/v1.0.0/NullableInputUI.dll",
+				"sha256": "1fc6b22d0c99b5f8c43da051df80d4b90a1bafae5a9de5a83ccea7ec28fef12a"
+			}]
+		},
+		"1.0.1": {
+			"releaseUrl": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/tag/v1.0.1",
+			"artifacts": [{
+				"url": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/download/v1.0.1/NullableInputUI.dll",
+				"sha256": "a673004e22f4a014264b6f501362582169e51f8f4972e91e20197c36e8a53859"
+			}]
+		},
+		"1.0.2": {
+			"releaseUrl": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/tag/v1.0.2",
+			"artifacts": [{
+				"url": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/download/v1.0.2/NullableInputUI.dll",
+				"sha256": "18cfe505c893d7b5ed543a0a9b859f34d7067f5f42c6f022908e4f3db2ab3fc4"
+			}]
+		},
+		"1.0.3": {
+			"releaseUrl": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/tag/v1.0.3",
+			"artifacts": [{
+				"url": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/download/v1.0.3/NullableInputUI.dll",
+				"sha256": "cb117619dfe0b01dbb22778d4f8543e5ee1cdf658e7eff7d5090b7475dea39f5"
+			}]
+		}
+	}
+}

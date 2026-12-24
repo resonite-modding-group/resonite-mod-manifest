@@ -5,6 +5,41 @@
 	"category": "Misc",
 	"sourceLocation": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions",
 	"versions": {
+		"2.3.0": {
+			"releaseUrl": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/tag/v2.3.0",
+			"artifacts": [{
+				"url": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/download/v2.3.0/ResoniteScreenshotExtensions.dll",
+				"sha256": "939d063c5cf31b4bca621e811428ba46481ab12f5acbaedd6faf15cb9dc106e8"
+			}]
+		},
+		"2.2.1": {
+			"releaseUrl": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/tag/v2.2.1",
+			"artifacts": [{
+				"url": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/download/v2.2.1/ResoniteScreenshotExtensions.dll",
+				"sha256": "63cea00dc72d5aebfe71ca93f68b0179de3af9a561761996e16e2d90d51e4ff0"
+			}]
+		},
+		"2.2.0": {
+			"releaseUrl": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/tag/v2.2.0",
+			"artifacts": [{
+				"url": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/download/v2.2.0/ResoniteScreenshotExtensions.dll",
+				"sha256": "f2ab9c0c3871f0b09dfe61a093ad95c759e7511e8f9035f67d9fe20eabf62382"
+			}]
+		},
+		"2.1.1": {
+			"releaseUrl": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/tag/v2.1.1",
+			"artifacts": [{
+				"url": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/download/v2.1.1/ResoniteScreenshotExtensions.dll",
+				"sha256": "f2bc17e7631df9b52aec77adbf01502cae99c493706e8dfe9c6e921170481943"
+			}]
+		},
+		"2.1.0": {
+			"releaseUrl": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/tag/v2.1.0",
+			"artifacts": [{
+				"url": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/download/v2.1.0/ResoniteScreenshotExtensions.dll",
+				"sha256": "cdf6ac29d41f4229bc1a91642eadb46748d91050b7c579f0f245e5fa9de9caaf"
+			}]
+		},
 		"2.0.3": {
 			"releaseUrl": "https://github.com/hantabaru1014/ResoniteScreenshotExtensions/releases/tag/v2.0.3",
 			"artifacts": [{
