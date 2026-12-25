@@ -32,6 +32,13 @@
 				"url": "https://github.com/rampa3/3DDashOnScreenResonite/releases/download/3.7.0.0/3DDashOnScreenResonite.dll",
 				"sha256": "a4d5aa5e707ab1492e27704ae37c3547b35a93537c353723f572a9ade6063a85"
 			}]
+		},
+		"3.7.1": {
+			"releaseUrl": "https://github.com/rampa3/3DDashOnScreenResonite/releases/tag/3.7.1.0",
+			"artifacts": [{
+				"url": "https://github.com/rampa3/3DDashOnScreenResonite/releases/download/3.7.1.0/3DDashOnScreenResonite.dll",
+				"sha256": "93061c820558e3b11b67473ab304605726b68245adb0047cecfa1d987fc071c1"
+			}]
 		}
 	}
 }
