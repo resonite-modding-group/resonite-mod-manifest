@@ -15,6 +15,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+    - name: Install exiftool
+      run: sudo apt-get update && sudo apt-get install -y libimage-exiftool-perl
+
     - name: Checkout code
       uses: actions/checkout@v7
 
@@ -40,10 +43,10 @@ jobs:
           check-jsonschema --schemafile 'schemas/mod-schema.json' "$file"
         done
 
-    - name: Validate Mod .dll retrieval and hashes
+    - name: Validate Mod artifacts hashes and versions
       run: |
         for file in ${{ steps.changed-mod-files.outputs.all_changed_files }}; do
-          while IFS=$'\t' read -r url sha; do
+          while IFS=$'\t' read -r version url sha; do
             curl -fSL -o artifact.bin "$url"
             if echo "$sha  artifact.bin" | sha256sum -c --status; then
               echo "Checksum matched for $url: $sha"
@@ -51,5 +54,20 @@ jobs:
               echo "Checksum mismatch for $url" >&2
               exit 1
             fi
-          done < <(jq -r '.versions[].artifacts[] | [.url, .sha256] | @tsv' "$file")
+
+            if [[ "$url" == *.dll ]]; then
+              ASM_VER=$(exiftool -AssemblyVersion -s -s -s "artifact.bin")
+              FILE_VER=$(exiftool -FileVersion -s -s -s "artifact.bin")
+
+              expected_version="$version.0"
+              if [[ "$expected_version" != "$ASM_VER" ]]; then
+                echo "Assembly version mismatch for $url. Expected '$expected_version', got '$ASM_VER'"
+                exit 1
+              fi
+              if [[ "$version" != "$FILE_VER" ]]; then
+                echo "Assembly file version mismatch for $url. Expected '$version', got '$FILE_VER'"
+                exit 1
+              fi
+            fi
+          done < <(jq -r '.versions | to_entries[] | .key as $v | .value.artifacts[] | [$v, .url, .sha256] | @tsv' "$file")
         done
