@@ -1,0 +1,21 @@
+{
+	"name": "VideoProxy",
+	"id": "dev.lecloutpanda.videoproxy",
+	"description": "Restores higher quality youtube content in game by using an external proxy to present the final video file to the game. This can also be used to get around geo blocking so everyone in world can see the video.",
+	"category": "Asset Importing",
+	"sourceLocation": "https://github.com/LeCloutPanda/VideoProxy",
+	"tags": [
+		"video",
+		"youtube",
+		"proxy"
+	],
+	"versions": {
+		"1.6.1": {
+			"releaseUrl": "https://github.com/LeCloutPanda/VideoProxy/releases/tag/v1.6.1",
+			"artifacts": [{
+				"url": "https://github.com/LeCloutPanda/VideoProxy/releases/download/v1.6.1/VideoProxy.dll",
+				"sha256": "e6a200a484a8f9e2cd37190cf0eecc7d1b5df86ddf61ddb445b2c96b28f9dd33"
+			}]
+		}
+	}
+}
