@@ -39,3 +39,17 @@ jobs:
           echo "Validating: $file"
           check-jsonschema --schemafile 'schemas/mod-schema.json' "$file"
         done
+
+    - name: Validate Mod .dll retrieval and hashes
+      run: |
+        for file in ${{ steps.changed-mod-files.outputs.all_changed_files }}; do
+          while IFS=$'\t' read -r url sha; do
+            curl -fSL -o artifact.bin "$url"
+            if echo "$sha  artifact.bin" | sha256sum -c --status; then
+              echo "Checksum matched for $url: $sha"
+            else
+              echo "Checksum mismatch for $url" >&2
+              exit 1
+            fi
+          done < <(jq -r '.versions[].artifacts[] | [.url, .sha256] | @tsv' "$file")
+        done
