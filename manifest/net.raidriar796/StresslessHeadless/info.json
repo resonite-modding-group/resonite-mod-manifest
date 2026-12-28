@@ -8,6 +8,16 @@
 	],
 	"sourceLocation": "https://codeberg.org/Raidriar/StresslessHeadless",
 	"versions": {
+  	"2.2.2": {
+  		"releaseUrl": "https://codeberg.org/Raidriar/StresslessHeadless/releases/tag/2.2.2",
+  		"artifacts": [
+  			{
+  				"url": "https://codeberg.org/Raidriar/StresslessHeadless/releases/download/2.2.2/StresslessHeadless.dll",
+  				"filename": "StresslessHeadless.dll",
+  				"sha256": "2AAA860BB5EC1BBE98A5297B6E4C25872170179CE7094D8DB04CCFCFC5AF8693"
+  			}
+  		]
+  	},
 		"2.2.1": {
 			"releaseUrl": "https://codeberg.org/Raidriar/StresslessHeadless/releases/tag/2.2.1",
 			"artifacts": [

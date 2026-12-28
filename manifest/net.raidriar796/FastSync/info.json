@@ -5,6 +5,16 @@
 	"category": "Optimization",
 	"sourceLocation": "https://codeberg.org/Raidriar/FastSync",
 	"versions": {
+  	"1.1.1": {
+  		"releaseUrl": "https://codeberg.org/Raidriar/FastSync/releases/tag/1.1.1",
+  		"artifacts": [
+  			{
+  				"url": "https://codeberg.org/Raidriar/FastSync/releases/download/1.1.1/FastSync.dll",
+  				"filename": "FastSync.dll",
+  				"sha256": "684FB022235CFB900422F28A75BC1AFBD22CE9DF477F8DEA52B50229917691AE"
+  			}
+  		]
+  	},
 		"1.1.0": {
 			"releaseUrl": "https://codeberg.org/Raidriar/FastSync/releases/tag/1.1.0",
 			"artifacts": [
