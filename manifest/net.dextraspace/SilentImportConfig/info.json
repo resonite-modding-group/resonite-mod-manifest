@@ -1,0 +1,21 @@
+{
+	"name": "SilentImportConfig",
+	"id": "net.dextraspace.SilentImportConfig",
+	"description": "Allows configuring specific AssetClasses to import silently (without a dialog).",
+	"category": "Asset Importing",
+	"sourceLocation": "https://github.com/Cyberboss/SilentImportConfig",
+	"tags": [
+		"silent",
+		"import",
+		"dialog"
+	],
+	"versions": {
+		"1.0.0": {
+			"releaseUrl": "https://github.com/Cyberboss/SilentImportConfig/releases/tag/v1.0.0",
+			"artifacts": [{
+				"url": "https://github.com/Cyberboss/SilentImportConfig/releases/download/v1.0.0/SilentImportConfig.dll",
+				"sha256": "a635b88408baf13423af5e1a223ae8368c1c36fbecd5f1f25b8b7680ff92a4e4"
+			}]
+		}
+	}
+}
