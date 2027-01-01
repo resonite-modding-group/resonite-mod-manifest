@@ -70,6 +70,14 @@
 			}],
 			"changelog": "Rebuilt against latest resonite and rml, fixed sounds not play properly, improved shared asset usage. \n Added automatic fallbacks for assets. Improved logging.",
 			"releaseUrl": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/tag/1.5.2"
+		},
+		"1.6.0": {
+			"artifacts": [{
+				"sha256": "02e959372d43ef13d76627ddeb5a307991679a8499da1e71384c5613f1560f0a",
+				"url": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/download/1.6.0/ProtoFluxOverhaul.dll"
+			}],
+			"changelog": "Many new features. Fixed node named ending in '>' showing formatting tags. Fixed wire scolling in saved headless server worlds.",
+			"releaseUrl": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/tag/1.6.0"
 		}
 	}
 }
