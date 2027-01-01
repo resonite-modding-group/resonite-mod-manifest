@@ -4,11 +4,6 @@
 	"description": "Allows configuring specific AssetClasses to import silently (without a dialog).",
 	"category": "Asset Importing",
 	"sourceLocation": "https://github.com/Cyberboss/SilentImportConfig",
-	"tags": [
-		"silent",
-		"import",
-		"dialog"
-	],
 	"versions": {
 		"1.0.0": {
 			"releaseUrl": "https://github.com/Cyberboss/SilentImportConfig/releases/tag/v1.0.0",
