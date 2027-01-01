@@ -6809,6 +6809,23 @@
                         }
                     }
                 },
+                "net.dextraspace.SilentImportConfig": {
+                    "category": "Asset Importing",
+                    "description": "Allows configuring specific AssetClasses to import silently (without a dialog).",
+                    "name": "SilentImportConfig",
+                    "sourceLocation": "https://github.com/Cyberboss/SilentImportConfig",
+                    "versions": {
+                        "1.0.0": {
+                            "artifacts": [
+                                {
+                                    "sha256": "a635b88408baf13423af5e1a223ae8368c1c36fbecd5f1f25b8b7680ff92a4e4",
+                                    "url": "https://github.com/Cyberboss/SilentImportConfig/releases/download/v1.0.0/SilentImportConfig.dll"
+                                }
+                            ],
+                            "releaseUrl": "https://github.com/Cyberboss/SilentImportConfig/releases/tag/v1.0.0"
+                        }
+                    }
+                },
                 "net.dextraspace.WorldOrbDynVars": {
                     "category": "Technical Tweaks",
                     "description": "A Resonite mod to attach a DynamicVariableSpace to a child slot of WorldOrb components that relays info for them.",
