@@ -39,3 +39,30 @@ jobs:
           echo "Validating: $file"
           check-jsonschema --schemafile 'schemas/mod-schema.json' "$file"
         done
+    - name: Check for duplicate JSON keys
+      env:
+        CHANGED_FILES: ${{ steps.changed-mod-files.outputs.all_changed_files }}
+      run: |
+        python3 - <<'EOF'
+        import json, os, shlex, sys
+
+        def reject_duplicates(pairs):
+            seen = {}
+            for k, v in pairs:
+                if k in seen:
+                    raise ValueError(f"Duplicate JSON key: {k!r}")
+                seen[k] = v
+            return seen
+
+        failed = False
+        for path in shlex.split(os.environ.get("CHANGED_FILES", "")):
+            if not os.path.exists(path):
+                continue
+            try:
+                with open(path, encoding="utf-8") as f:
+                    json.load(f, object_pairs_hook=reject_duplicates)
+            except ValueError as exc:
+                print(f"{path}: {exc}", file=sys.stderr)
+                failed = True
+        sys.exit(1 if failed else 0)
+        EOF
